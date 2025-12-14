@@ -1,0 +1,14 @@
+
+    
+    
+    
+    create table "analytics"."homework_homework"."iris_dataset" ("sepal_length" float,"sepal_width" float,"petal_length" float,"petal_width" float,"species" varchar)
+  ;
+    -- dbt seed --
+    
+          insert into "analytics"."homework_homework"."iris_dataset" ("sepal_length", "sepal_width", "petal_length", "petal_width", "species") values
+          (%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s)
+      
+
+;
+  

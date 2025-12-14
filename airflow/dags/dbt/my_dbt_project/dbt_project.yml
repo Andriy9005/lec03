@@ -1,0 +1,13 @@
+name: "my_dbt_project"
+version: "1.0.0"
+config-version: 2
+
+profile: "iris_dbt"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  my_dbt_project:
+    +schema: homework
+    +materialized: table

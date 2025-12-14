@@ -1,0 +1,1 @@
+{"_invocation_id": "cb0bb22a-60aa-4129-8eb3-9052ebd0eb69", "linked": {"0": {"name": "source.homework.analytics.iris_dataset", "type": "source", "succ": [2]}, "1": {"name": "seed.homework.iris_dataset", "type": "seed"}, "2": {"name": "model.homework.stg_iris", "type": "model", "succ": [3]}, "3": {"name": "model.homework.iris_processed", "type": "model"}}}

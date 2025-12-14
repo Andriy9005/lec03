@@ -1,0 +1,37 @@
+# env
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# airflow logs
+logs/
+airflow_logs/
+airflow/logs/
+*.log
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# docker volumes / local state
+postgres_analytics_data/
+postgres_airflow/
+**/pgdata/
+**/data/
+
+# ML artifacts
+ml_models/
+ml_results/
+models/
+inference_results/
+*.pkl
+*.joblib
+*.h5
+*.onnx
